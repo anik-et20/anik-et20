@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Aniket Vaishya</h1>
 
-<h3 align="center">💻 Computer Science Student | Building Meaningful Software | Exploring AI | Lifelong Learner</h3>
+<h3 align="center">💻 Computer Science Student | Building Meaningful Software | Exploring AI </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;AI+Enthusiast;Always+Building+Something+New" alt="Typing animation" />
@@ -8,12 +8,11 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 B.Tech in Computer Science and Engineering at **BML Munjal University**
+- 🎓 Computer Science and Engineering Student 
 - 💻 Passionate about Software Development
 - 🌱 Currently learning **Full Stack Development & AI**
 - 🚀 Love building real-world projects
 - 🤝 Open to collaborating on interesting projects
-- ⚡ Fun fact: *The best way to learn is by building.*
 
 ## 🛠️ Tech Stack
 
