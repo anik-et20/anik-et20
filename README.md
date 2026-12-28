@@ -20,10 +20,8 @@
 <p>
   <img src="https://skillicons.dev/icons?i=java,py,js,ts,html,css,nodejs,nextjs,tailwind,fastapi,mongodb,mysql&perline=12" alt="Java, Python, JavaScript, TypeScript, HTML, CSS, Node.js, Next.js, Tailwind, FastAPI, MongoDB, MySQL" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,docker,vercel,postman,git,github,vscode&perline=12" alt="TensorFlow, scikit-learn, Docker, Vercel, Postman, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,docker,vercel,git,github,vscode&perline=12" alt="TensorFlow, scikit-learn, Docker, Vercel, Git, GitHub, VS Code" />
 </p>
-
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 
 ## 📊 GitHub Stats
 
